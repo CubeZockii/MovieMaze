@@ -1,5 +1,5 @@
 ﻿// --- Configuration ---
-const apiUrl = "https://moviemaze.pulledtheirlife.support/api";
+const apiUrl = "https://movies.norvyn.dev/api";
 const imageUrl = "https://image.tmdb.org/t/p/w500";
 const backdropUrl = "https://image.tmdb.org/t/p/w1280";
 
